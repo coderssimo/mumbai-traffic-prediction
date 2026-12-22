@@ -1,0 +1,17 @@
+# Coordinates are approximate. Check each point on a map before collecting.
+roads:
+  - id: weh_andheri
+    name: Western Express Highway, Andheri
+    lat: 19.1190
+    lon: 72.8550
+    flood_prone: false
+  - id: ambedkar_hindmata
+    name: Dr Ambedkar Road, Hindmata
+    lat: 19.0070
+    lon: 72.8420
+    flood_prone: true
+  - id: lbs_kurla
+    name: LBS Marg, Kurla
+    lat: 19.0720
+    lon: 72.8830
+    flood_prone: true
