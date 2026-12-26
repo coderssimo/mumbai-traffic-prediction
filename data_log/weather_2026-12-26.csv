@@ -1,0 +1,4 @@
+road_id,observed_at,temperature_c,humidity_pct,rain_mm,interval_s
+weh_andheri,2026-12-26T01:00:00+00:00,22.3,68.0,0.0,900
+ambedkar_hindmata,2026-12-26T01:00:00+00:00,22.9,65.0,0.0,900
+lbs_kurla,2026-12-26T01:00:00+00:00,22.3,68.0,0.0,900
